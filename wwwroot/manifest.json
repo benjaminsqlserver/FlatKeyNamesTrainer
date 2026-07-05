@@ -1,0 +1,28 @@
+{
+  "name": "Flat Key Note Names Trainer",
+  "short_name": "Flat Keys",
+  "id": "flat-key-note-names-trainer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#1f2933",
+  "description": "Learn what a musical flat is and the letter names of the 7 flat keys (A♭-G♭) through an explainer, guided playback, and a flashcard quiz, using your MIDI keyboard or the built-in synth.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}
